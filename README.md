@@ -439,7 +439,7 @@ These enhancements would require the relevant additional data and measures.
 
 **Explore the complete project demonstration video.**
 
-[ ▶ ADD YOUR GOOGLE DRIVE VIDEO LINK HERE ]
+https://drive.google.com/file/d/1fnR8LMqdRNluRQze5RhgJ_QnaHFU5bnK/view?usp=sharing
 
 *Video demonstration will be added soon.*
 
